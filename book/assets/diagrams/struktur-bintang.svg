@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320">
+  <rect width="800" height="320" rx="12" fill="#ffffff" />
+  <text x="400" y="32" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">
+    Kesetimbangan Hidrostatik &amp; Struktur Transportasi Energi Bintang
+  </text>
+
+  <!-- Left: Hydrostatic Equilibrium -->
+  <rect x="30" y="54" width="320" height="236" rx="10" fill="#f8fafc" stroke="#cbd5e1" />
+  <text x="190" y="78" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f4c81">1. Kesetimbangan Hidrostatik</text>
+  <circle cx="190" cy="176" r="78" fill="#fef3c7" stroke="#f59e0b" stroke-width="2" />
+  <circle cx="190" cy="176" r="24" fill="#ef4444" opacity="0.85" />
+  <!-- Shell element -->
+  <rect x="170" y="114" width="40" height="16" rx="3" fill="#0284c7" opacity="0.8" />
+  <!-- Inward gravity arrow -->
+  <line x1="190" y1="86" x2="190" y2="110" stroke="#0f172a" stroke-width="2.5" />
+  <polygon points="190,113 185,104 195,104" fill="#0f172a" />
+  <text x="200" y="99" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#0f172a">Gravitasi (ke dalam)</text>
+  <!-- Outward pressure arrow -->
+  <line x1="190" y1="150" x2="190" y2="133" stroke="#dc2626" stroke-width="2.5" />
+  <polygon points="190,129 185,138 195,138" fill="#dc2626" />
+  <text x="200" y="146" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#dc2626">Gradien Tekanan</text>
+  <text x="190" y="274" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">dP/dr = −G M(r) ρ(r) / r²</text>
+
+  <!-- Right: Interior structure by mass -->
+  <rect x="370" y="54" width="400" height="236" rx="10" fill="#f8fafc" stroke="#cbd5e1" />
+  <text x="570" y="78" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#b45309">2. Struktur Zona Konvektif &amp; Radiatif</text>
+
+  <!-- Sun-like 1 M_sun -->
+  <circle cx="450" cy="166" r="56" fill="#fde047" stroke="#ca8a04" stroke-width="2" />
+  <circle cx="450" cy="166" r="38" fill="#fef08a" stroke="#eab308" stroke-dasharray="3 3" />
+  <circle cx="450" cy="166" r="14" fill="#ef4444" />
+  <text x="450" y="242" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#0f172a">~1 M☉ (Matahari)</text>
+  <text x="450" y="258" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#475569">Inti Fusi → Zona Radiatif</text>
+  <text x="450" y="272" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#475569">→ Konveksi di luar</text>
+
+  <!-- Massive star > 1.5 M_sun -->
+  <circle cx="670" cy="166" r="58" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2" />
+  <circle cx="670" cy="166" r="22" fill="#f97316" stroke="#c2410c" stroke-dasharray="3 3" />
+  <text x="670" y="242" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#0f172a">Bintang Masif (&gt;1,5 M☉)</text>
+  <text x="670" y="258" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#475569">Inti Konvektif (Siklus CNO)</text>
+  <text x="670" y="272" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#475569">→ Selubung Radiatif</text>
+</svg>

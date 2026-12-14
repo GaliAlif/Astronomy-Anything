@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 300" width="780" height="300">
+  <rect width="780" height="300" rx="12" fill="#ffffff" />
+  <text x="390" y="32" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">
+    Paralaks Trigonometri Bintang: Definisi Satuan Parsec
+  </text>
+
+  <!-- Earth Orbit (left) -->
+  <ellipse cx="140" cy="165" rx="34" ry="82" fill="none" stroke="#94a3b8" stroke-dasharray="4 4" stroke-width="1.5" />
+  <circle cx="140" cy="165" r="14" fill="#fbbf24" stroke="#b45309" stroke-width="1.5" />
+  <text x="115" y="169" text-anchor="end" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#b45309">Matahari</text>
+
+  <circle cx="140" cy="83" r="6.5" fill="#2563eb" />
+  <text x="140" y="68" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#1d4ed8">Bumi (Januari)</text>
+
+  <circle cx="140" cy="247" r="6.5" fill="#2563eb" />
+  <text x="140" y="268" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#1d4ed8">Bumi (Juli)</text>
+
+  <!-- Baseline 1 AU -->
+  <line x1="140" y1="83" x2="140" y2="150" stroke="#0f4c81" stroke-width="2" />
+  <text x="150" y="122" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0f4c81">1 AU</text>
+
+  <!-- Distant Background Stars (right) -->
+  <rect x="690" y="68" width="60" height="194" rx="8" fill="#0f172a" />
+  <circle cx="715" cy="96" r="2" fill="#ffffff" />
+  <circle cx="732" cy="128" r="1.5" fill="#cbd5e1" />
+  <circle cx="708" cy="164" r="2" fill="#ffffff" />
+  <circle cx="728" cy="202" r="2" fill="#ffffff" />
+  <circle cx="716" cy="236" r="1.5" fill="#cbd5e1" />
+  <text x="720" y="58" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#334155">Bintang Latar</text>
+
+  <!-- Target Star at x=470, y=165 -->
+  <line x1="140" y1="165" x2="470" y2="165" stroke="#0f4c81" stroke-dasharray="5 4" stroke-width="1.5" />
+  <line x1="140" y1="83" x2="690" y2="213" stroke="#0d9488" stroke-width="1.6" />
+  <line x1="140" y1="247" x2="690" y2="117" stroke="#0d9488" stroke-width="1.6" />
+
+  <circle cx="470" cy="165" r="8" fill="#f59e0b" stroke="#b45309" stroke-width="1.5" />
+  <text x="470" y="146" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f172a">Bintang Dekat</text>
+
+  <!-- Angle p arc -->
+  <path d="M 412 165 A 58 58 0 0 1 414 151" fill="none" stroke="#dc2626" stroke-width="2" />
+  <text x="402" y="156" text-anchor="end" font-family="sans-serif" font-size="12" font-weight="bold" fill="#dc2626">p</text>
+
+  <text x="305" y="182" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f4c81">Jarak d = 1 / p (parsec)</text>
+  <text x="390" y="288" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#475569">
+    Jika sudut paralaks p = 1 detik busur (1″), jarak bintang tepat 1 parsec ≈ 3,26 tahun cahaya.
+  </text>
+</svg>

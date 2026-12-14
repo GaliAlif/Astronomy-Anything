@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340">
+  <rect width="800" height="340" rx="12" fill="#ffffff" />
+  <text x="400" y="32" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">
+    Tangga Jarak Kosmik (Cosmic Distance Ladder)
+  </text>
+
+  <!-- Step blocks rising left to right -->
+  <rect x="40" y="242" width="130" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" />
+  <text x="105" y="266" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e3a8a">1. Radar &amp; AU</text>
+  <text x="105" y="286" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#1e40af">Tata Surya (~10 AU)</text>
+
+  <rect x="160" y="200" width="145" height="60" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.8" />
+  <text x="232" y="224" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#134e4a">2. Paralaks (Gaia)</text>
+  <text x="232" y="244" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#115e59">Hingga ~10 kpc</text>
+
+  <rect x="295" y="158" width="150" height="60" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.8" />
+  <text x="370" y="182" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#78350f">3. Variabel Cepheid</text>
+  <text x="370" y="202" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#92400e">Galaksi Dekat (~40 Mpc)</text>
+
+  <rect x="435" y="116" width="160" height="60" rx="8" fill="#fce7f3" stroke="#db2777" stroke-width="1.8" />
+  <text x="515" y="140" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#831843">4. Supernova Tipe Ia</text>
+  <text x="515" y="160" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#9d174d">Hingga ~Gpc (z ~ 1+)</text>
+
+  <rect x="585" y="74" width="175" height="60" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8" />
+  <text x="672" y="98" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#4c1d95">5. Hukum Hubble–Lemaître</text>
+  <text x="672" y="118" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#5b21b6">Skala Kosmologis</text>
+
+  <text x="400" y="324" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#475569">
+    Setiap anak tangga mengkalibrasi anak tangga berikutnya—kesalahan pada dasar tangga merambat hingga pengukuran H₀.
+  </text>
+</svg>

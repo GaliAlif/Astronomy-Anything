@@ -1,0 +1,10 @@
+node_modules/
+book/.vitepress/cache/
+book/.vitepress/dist/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+__pycache__/
+*.pyc

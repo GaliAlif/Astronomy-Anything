@@ -1,0 +1,21 @@
+{
+  "name": "atlas-kosmos",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Buku teks interaktif astronomi dan astrofisika dari dasar hingga lanjut (Hybrid Markdown + VitePress Web Book).",
+  "scripts": {
+    "dev": "vitepress dev book",
+    "build": "vitepress build book",
+    "preview": "vitepress preview book",
+    "verify:book": "node scripts/verify-book.mjs",
+    "verify:physics": "python scripts/physics-verify.py",
+    "verify": "node scripts/verify-book.mjs && python scripts/physics-verify.py"
+  },
+  "devDependencies": {
+    "@mdit/plugin-katex": "^1.2.1",
+    "katex": "^0.19.1",
+    "lucide-vue-next": "^1.0.0",
+    "vitepress": "^1.6.4"
+  }
+}

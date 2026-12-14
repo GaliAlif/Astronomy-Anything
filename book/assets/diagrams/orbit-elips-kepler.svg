@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360">
+  <rect width="760" height="360" rx="12" fill="#ffffff" />
+  <text x="380" y="32" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">
+    Anatomi Orbit Elips Kepler (Hukum I &amp; II Kepler)
+  </text>
+
+  <!-- Center (380, 195), rx=250, ry=130 => c = sqrt(250^2 - 130^2) = 213.5, e=0.85? Let's make rx=250, ry=170 => c=183 (e=0.73) -->
+  <!-- Wait: height 360, ry=115 => c = sqrt(250^2 - 115^2) = 222 too wide? Let's use rx=240, ry=135 => c = 198 (e=0.82) or rx=240, ry=150 => c=187? No, better rx=250, ry=125? Let's use rx=240, ry=120 -> visually clear ellipse with foci at +/- 170! -->
+  <!-- Actually let's use exact math: rx=240, ry=125 => c = sqrt(240^2 - 125^2) = 204.9 (e=0.85) or ry=180 -> too tall. Let's use rx=250, ry=140 => c = sqrt(250^2 - 140^2) = 207.1 -->
+  <!-- Wait for cleaner look: rx=240, ry=150 is 300px tall; let's use viewBox height 390 or rx=230, ry=125 -> c=193 -->
+  <ellipse cx="380" cy="195" rx="230" ry="125" fill="#f8fafc" stroke="#0f4c81" stroke-width="2.5" />
+
+  <!-- Equal area wedge near perihelion (right focus F1 at 380+193 = 573) -->
+  <path d="M 573 195 L 596 154 A 230 125 0 0 1 610 195 Z" fill="rgba(245, 158, 11, 0.28)" stroke="#d97706" stroke-width="1.2" />
+  <!-- Equal area wedge near aphelion (longer narrow triangle) -->
+  <path d="M 573 195 L 154 172 A 230 125 0 0 0 150 195 Z" fill="rgba(37, 99, 235, 0.20)" stroke="#2563eb" stroke-width="1.2" />
+
+  <!-- Major axis & Minor axis -->
+  <line x1="150" y1="195" x2="610" y2="195" stroke="#94a3b8" stroke-dasharray="5 4" stroke-width="1.5" />
+  <line x1="380" y1="70" x2="380" y2="320" stroke="#94a3b8" stroke-dasharray="5 4" stroke-width="1.5" />
+
+  <!-- Center O -->
+  <circle cx="380" cy="195" r="3.5" fill="#475569" />
+  <text x="386" y="211" font-family="sans-serif" font-size="11.5" fill="#475569">Pusat O</text>
+
+  <!-- Foci -->
+  <circle cx="187" cy="195" r="4" fill="#64748b" />
+  <text x="187" y="214" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#475569">Fokus Kosong F₂</text>
+
+  <circle cx="573" cy="195" r="11" fill="#fbbf24" stroke="#b45309" stroke-width="2" />
+  <text x="573" y="222" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#b45309">Matahari (F₁)</text>
+
+  <!-- Semi-major & Semi-minor brackets -->
+  <text x="495" y="187" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f172a">a</text>
+  <text x="392" y="132" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f172a">b</text>
+  <text x="478" y="212" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#475569">c = a·e</text>
+
+  <!-- Planet & velocity vector -->
+  <circle cx="485" cy="84" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="1.5" />
+  <line x1="573" y1="195" x2="485" y2="84" stroke="#0f4c81" stroke-width="1.8" />
+  <text x="518" y="142" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f4c81">r</text>
+  <text x="485" y="68" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#1d4ed8">Planet</text>
+
+  <!-- Perihelion & Aphelion labels -->
+  <text x="620" y="199" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#b45309">Perihelion</text>
+  <text x="620" y="214" font-family="sans-serif" font-size="10.5" fill="#475569">r_p = a(1−e)</text>
+  <text x="142" y="199" text-anchor="end" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#1d4ed8">Aphelion</text>
+  <text x="142" y="214" text-anchor="end" font-family="sans-serif" font-size="10.5" fill="#475569">r_a = a(1+e)</text>
+
+  <text x="380" y="344" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#475569">
+    Kedua sektor berwarna memiliki luas yang sama dalam selang waktu Δt yang sama (Hukum II Kepler: kekekalan momentum sudut).
+  </text>
+</svg>
